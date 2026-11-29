@@ -255,3 +255,18 @@ kbd { font: 500 14px var(--mono); background: var(--surface); border: 1px solid 
   .hero .trust { order: 5; }
   .hero .fine { order: 6; }
 }
+
+/* Sticky header (Apple-style local nav) */
+html { scroll-padding-top: 76px; }
+.site-header { position: sticky; top: 0; z-index: 50; padding: 12px 0;
+  background: rgba(242,244,247,.86); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid transparent; transition: border-color .25s; }
+.site-header.is-stuck { border-bottom-color: rgba(15,23,42,.08); }
+@media (min-width: 861px) { .shows figure { top: 88px; } }
+/* Phones and small tablets: the bar's button appears once the hero buttons scroll away */
+@media (max-width: 860px) {
+  .site-header nav .btn-primary { transition: opacity .25s ease, transform .25s ease; }
+  .site-header.hero-cta-visible nav .btn-primary { opacity: 0; transform: translateY(-4px); pointer-events: none; }
+}
+@media (max-width: 600px) { .site-header { padding: 10px 0; } html { scroll-padding-top: 64px; } }
+@media (prefers-reduced-motion: reduce) { .site-header nav .btn-primary { transition: none; } }
