@@ -241,3 +241,17 @@ kbd { font: 500 14px var(--mono); background: var(--surface); border: 1px solid 
 .site-footer a:hover { color: var(--ink); text-decoration: underline; }
 .site-footer .sep { margin: 0 8px; opacity: .5; }
 .site-footer .yt { display: inline-flex; align-items: center; gap: 6px; margin-right: 8px; color: var(--ink); }
+
+/* Phones: headline, then the proof, then the pitch and buttons */
+@media (max-width: 600px) {
+  .hero { padding: 12px 0 48px; }
+  .hero .wrap { gap: 0; }
+  .hero .wrap > div { display: contents; }
+  .hero h1 { order: 1; font-size: 36px; }
+  .hero .readout { order: 2; margin: 24px 0 0; }
+  .hero .lede { order: 3; font-size: 17px; margin-top: 24px; }
+  .hero .actions { order: 4; margin-top: 24px; flex-direction: column; }
+  .hero .actions .btn { width: 100%; justify-content: center; text-align: center; }
+  .hero .trust { order: 5; }
+  .hero .fine { order: 6; }
+}
