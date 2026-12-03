@@ -161,8 +161,7 @@ section { padding: 72px 0; }
 /* Footer */
 .site-footer { padding: 48px 0 64px; color: var(--muted); font-size: 15px; }
 .site-footer .wrap { display: flex; flex-wrap: wrap; gap: 16px 48px; justify-content: space-between; align-items: center; }
-.site-footer nav { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
-.site-footer nav .legal { font-size: 14px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
 .site-footer a { color: var(--muted); }
 
 /* Simple text pages */
@@ -245,7 +244,9 @@ kbd { font: 500 14px var(--mono); background: var(--surface); border: 1px solid 
 /* Phones: links first, maker line last, 44 pt tap targets */
 @media (max-width: 600px) {
   .site-footer .wrap { flex-direction: column-reverse; align-items: center; text-align: center; gap: 8px; }
-  .site-footer nav { align-items: center; gap: 0; }
+  .site-footer nav { justify-content: center; gap: 0 20px; }
+  .site-footer nav::after { content: ""; flex-basis: 100%; order: 1; }
+  .site-footer nav a:nth-child(n+4) { order: 2; }
   .site-footer nav a { display: inline-flex; align-items: center; min-height: 44px; }
 }
 
