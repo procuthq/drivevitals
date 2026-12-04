@@ -7,6 +7,34 @@
     <language>en</language>
     <!-- New releases go here, newest first. Each <item> is generated with Sparkle's generate_appcast / sign_update. -->
     <item>
+      <title>Version 1.3</title>
+      <pubDate>Fri, 04 Dec 2026 03:45:00 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+  <li>DriveVitals now speaks Russian and follows your Mac's language.</li>
+  <li>Keep open in a window: DriveVitals stays on top of other windows while you work.</li>
+  <li>When a drive is slow because of its own USB 2.0 adapter, DriveVitals now shows “Limited by the drive” in amber, because a new cable won't help. Red still means the cable, hub or port is the problem.</li>
+  <li>Hard drives are now recognized, including older USB 2.0 enclosures.</li>
+  <li>Phones show as Phone, not Camera.</li>
+  <li>A cleaner About window, with a button to copy the support email address.</li>
+</ul>
+      ]]></description>
+      <description xml:lang="ru"><![CDATA[
+<ul>
+  <li>DriveVitals теперь на русском и использует язык вашего Mac.</li>
+  <li>«Открыть в отдельном окне»: DriveVitals остаётся поверх других окон, пока вы работаете.</li>
+  <li>Если диск медленный из-за собственного адаптера USB 2.0, DriveVitals теперь показывает жёлтым «Ограничено самим диском»: новый кабель не поможет. Красный по-прежнему означает, что проблема в кабеле, хабе или порту.</li>
+  <li>Теперь распознаются жёсткие диски, включая старые корпуса USB 2.0.</li>
+  <li>Телефоны отображаются как «Телефон», а не «Камера».</li>
+  <li>Обновлённое окно «О программе» с кнопкой, которая копирует адрес поддержки.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/procuthq/drivevitals/releases/download/v1.3/DriveVitals.dmg" type="application/octet-stream" sparkle:edSignature="IFeFMMR4wFrB2CRznugETD8pPrJiNPlk4Lirhxnc8iNGJEOXIeQKc8NM2qMVzVWw3KTPwb8ZSzdOmQZvENhGBA==" length="3711992" />
+    </item>
+    <item>
       <title>Version 1.2</title>
       <pubDate>Fri, 27 Nov 2026 20:58:13 +0000</pubDate>
       <sparkle:version>3</sparkle:version>

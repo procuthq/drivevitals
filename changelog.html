@@ -19,7 +19,7 @@
 <link rel="icon" href="assets/favicon.png?v=2">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png?v=2">
 <link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 <header class="site-header">
@@ -30,7 +30,20 @@
 </header>
 <main class="page"><div class="wrap">
 
+<p class="ru-note" lang="ru" hidden>Эта страница пока доступна только на английском. <a href="/ru/">Вернуться на русскую версию</a></p>
+<script>try{if(/^\/ru\//.test(new URL(document.referrer).pathname)&&new URL(document.referrer).host===location.host)document.querySelector(".ru-note").hidden=false}catch(e){}</script>
 <h1>What's new</h1>
+<h2>Version 1.3</h2>
+<p class="meta">4 December 2026</p>
+<ul>
+  <li>DriveVitals now speaks Russian and follows your Mac's language.</li>
+  <li>Keep open in a window: DriveVitals stays on top of other windows while you work.</li>
+  <li>When a drive is slow because of its own USB 2.0 adapter, DriveVitals now shows “Limited by the drive” in amber, because a new cable won't help. Red still means the cable, hub or port is the problem.</li>
+  <li>Hard drives are now recognized, including older USB 2.0 enclosures.</li>
+  <li>Phones show as Phone, not Camera.</li>
+  <li>A cleaner About window, with a button to copy the support email address.</li>
+</ul>
+
 <h2>Version 1.2</h2>
 <p class="meta">28 November 2026</p>
 <ul>
