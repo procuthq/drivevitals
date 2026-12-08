@@ -126,6 +126,10 @@ section { padding: 72px 0; }
 .plan-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
 .price { font: 700 40px var(--display); }
 .price small { font: 400 16px var(--body); color: var(--muted); margin-left: 6px; }
+/* Launch week (until 16 Dec): old price struck through, one quiet line under the title */
+.plan-head { flex-wrap: wrap; }
+.price .was { font: 500 20px var(--display); color: var(--muted); text-decoration-thickness: 1.5px; margin-right: 10px; }
+.plan .launch { margin-top: 6px; font: 600 14px var(--body); color: var(--pulse-ink); }
 .plan ul { list-style: none; margin: 22px 0 26px; padding: 0; }
 .plan li { padding: 8px 0 8px 28px; position: relative; }
 .plan li::before {
