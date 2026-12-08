@@ -301,3 +301,9 @@ html { scroll-padding-top: 76px; }
   .site-header nav .btn-small .btn-extra { display: none; }
 }
 .ru-note { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+
+/* Launch ribbon (until 16 Dec): one line above the header, scrolls away */
+.ribbon { background: var(--navy); text-align: center; font: 500 14px/1.45 var(--body); }
+.ribbon a, .ribbon a:link, .ribbon a:visited { display: block; padding: 10px 20px; color: #fff; text-decoration: none; }
+.ribbon span { color: var(--pulse); font-weight: 600; white-space: nowrap; text-decoration: none; }
+.ribbon a:hover span { text-decoration: underline; }
